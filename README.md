@@ -4,6 +4,12 @@ A reproducible retail analytics project using Python, Pandas, NumPy, Matplotlib 
 
 > **Important:** The included dataset is synthetic. It is useful for demonstrating analytical methods, but its findings are not evidence about a real retailer.
 
+## Dashboard Preview
+
+![Retail Sales Dashboard](images/dashboard.png)
+
+*Built with Python and Matplotlib on synthetic data.*
+
 ## Project workflow
 
 Raw dataset → Data cleaning (Python) → Exploratory data analysis → Business analysis → SQL analysis → Power BI dashboard (planned) → [Business recommendations](RECOMMENDATIONS.md)
