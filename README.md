@@ -4,6 +4,14 @@ A reproducible retail analytics project using Python, Pandas, NumPy, Matplotlib 
 
 > **Important:** The included dataset is synthetic. It is useful for demonstrating analytical methods, but its findings are not evidence about a real retailer.
 
+## Project workflow
+
+Raw dataset → Data cleaning (Python) → Exploratory data analysis → Business analysis → SQL analysis → Power BI dashboard (planned) → [Business recommendations](RECOMMENDATIONS.md)
+
+![Monthly revenue and profit](images/01_monthly_revenue_profit.png)
+![Profit margin by category](images/03_category_margin.png)
+![Profit margin by discount](images/05_discount_margin.png)
+
 ## Project objectives
 
 - Measure revenue, profit, order volume, average order value and profit margin.
@@ -25,6 +33,8 @@ retail-sales-analysis/
 ├── generate_data.py              # reproducible dataset generator
 ├── analysis.py                   # cleaning, analysis, charts and report
 ├── requirements.txt
+├── RECOMMENDATIONS.md
+├── images/
 ├── sql/
 │   └── analysis_queries.sql
 ├── tests/
