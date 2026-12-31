@@ -42,3 +42,8 @@ discount
 0.2        5641770.7   398561.9       7.1
 0.3        2613648.2    26159.9       1.0
 ```
+
+## Conclusions
+1. Electronics drives the most revenue and profit, but Clothing has the highest margin (34.0%).
+2. Sales peak in October and are lowest in April. West leads on revenue, though the four regions are close.
+3. Yes. Margin falls from 23.6% with no discount to 1.0% at 30%, so discounts above 20% should be limited.
